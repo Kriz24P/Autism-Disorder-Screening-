@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Databases
+users.db
+*.db
+*.sqlite3
+
+# Node/Frontend
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+.env
+.env.local
+
+# Build/System artifacts
+.DS_Store
+Thumbs.db
+repomix-output.xml

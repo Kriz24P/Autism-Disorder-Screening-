@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "in-delhi-1",
+    "name": "Action For Autism (AFA) - National Centre",
+    "type": "Autism Center",
+    "address": "Pocket 7 & 8, Jasola Vihar, New Delhi, Delhi 110025",
+    "phone": "+91 11 4054 7777",
+    "website": "https://www.autism-india.org",
+    "lat": 28.5398,
+    "lng": 77.2912
+  },
+  {
+    "id": "in-delhi-2",
+    "name": "Nayati Child Development & Autism Center",
+    "type": "Pediatric Clinic",
+    "address": "Okhla Phase III, New Delhi, Delhi 110020",
+    "phone": "+91 11 4900 5000",
+    "website": "https://www.nayatihealthcare.com",
+    "lat": 28.5375,
+    "lng": 77.2732
+  },
+  {
+    "id": "in-delhi-3",
+    "name": "Aarohan Child Development Centre",
+    "type": "Developmental Clinic",
+    "address": "Sector 12, Dwarka, New Delhi, Delhi 110075",
+    "phone": "+91 98111 23456",
+    "website": "https://www.aarohanchild.com",
+    "lat": 28.5921,
+    "lng": 77.0465
+  },
+  {
+    "id": "in-delhi-4",
+    "name": "Orkids Clinic for Special Education",
+    "type": "Special Education Center",
+    "address": "Kalkaji, New Delhi, Delhi 110019",
+    "phone": "+91 11 4160 1445",
+    "website": "https://www.orkids.in",
+    "lat": 28.5399,
+    "lng": 77.2588
+  },
+  {
+    "id": "in-delhi-5",
+    "name": "Fortis Child Development Centre (Gurgaon)",
+    "type": "Hospital Pediatric Dept",
+    "address": "Sector 44, Gurugram, Haryana 122002",
+    "phone": "+91 124 496 2200",
+    "website": "https://www.fortishealthcare.com",
+    "lat": 28.4528,
+    "lng": 77.0722
+  },
+  {
+    "id": "in-delhi-6",
+    "name": "Max Healthcare Development Clinic",
+    "type": "Hospital Clinic",
+    "address": "Saket, New Delhi, Delhi 110017",
+    "phone": "+91 11 2651 5050",
+    "website": "https://www.maxhealthcare.in",
+    "lat": 28.5276,
+    "lng": 77.2117
+  },
+  {
+    "id": "in-delhi-7",
+    "name": "Medharbour Autism Assessment Unit",
+    "type": "Autism Center",
+    "address": "Sector 48, Gurugram, Haryana 122018",
+    "phone": "+91 96500 66500",
+    "website": "https://www.medharbour.com",
+    "lat": 28.4132,
+    "lng": 77.0422
+  },
+  {
+    "id": "in-delhi-8",
+    "name": "Apollo Centre for Child Development",
+    "type": "Medical Center",
+    "address": "Sarita Vihar, Mathura Road, New Delhi 110076",
+    "phone": "+91 11 2692 5858",
+    "website": "https://delhi.apollohospitals.com",
+    "lat": 28.5305,
+    "lng": 77.2994
+  },
+  {
+    "id": "in-delhi-9",
+    "name": "Samadhan Early Intervention Center",
+    "type": "Early Intervention",
+    "address": "Sector 5, Dakshinpuri, New Delhi 110062",
+    "phone": "+91 11 2995 5585",
+    "website": "https://www.samadhanindia.org",
+    "lat": 28.5147,
+    "lng": 77.2345
+  },
+  {
+    "id": "in-delhi-10",
+    "name": "Psycare Neuropsychiatry & Autism Clinic",
+    "type": "Mental Health Center",
+    "address": "Jasola District Centre, New Delhi 110025",
+    "phone": "+91 11 4010 4010",
+    "website": "https://www.psycare.in",
+    "lat": 28.5342,
+    "lng": 77.2882
+  },
+  {
+    "id": "in-delhi-11",
+    "name": "VIMHANS Pediatric Psychiatry Division",
+    "type": "Psychiatry Center",
+    "address": "Nehru Nagar, New Delhi, Delhi 110065",
+    "phone": "+91 11 2984 9010",
+    "website": "https://www.vimhans.com",
+    "lat": 28.5678,
+    "lng": 77.2512
+  },
+  {
+    "id": "in-delhi-12",
+    "name": "Delhi Autism Support Network",
+    "type": "Support Center",
+    "address": "Connaught Place, New Delhi, Delhi 110001",
+    "phone": "+91 99990 12345",
+    "website": "https://www.delhiautismsupport.org",
+    "lat": 28.6304,
+    "lng": 77.2177
+  },
+  {
+    "id": "in-delhi-13",
+    "name": "Saraswati Child Therapy Clinic",
+    "type": "Therapy Clinic",
+    "address": "Noida Sector 62, Noida, Uttar Pradesh 201301",
+    "phone": "+91 120 422 3456",
+    "website": "https://www.saraswatitherapy.com",
+    "lat": 28.6214,
+    "lng": 77.3639
+  },
+  {
+    "id": "in-delhi-14",
+    "name": "Sensory Sensory Integration Center",
+    "type": "Therapy Clinic",
+    "address": "South Extension II, New Delhi, Delhi 110049",
+    "phone": "+91 11 4650 9999",
+    "website": "https://www.sensoryintegration.in",
+    "lat": 28.5682,
+    "lng": 77.2185
+  },
+  {
+    "id": "in-delhi-15",
+    "name": "Aastha Pediatric Neuro & Autism Centre",
+    "type": "Neurology Center",
+    "address": "Rohini Sector 9, New Delhi, Delhi 110085",
+    "phone": "+91 98100 55544",
+    "website": "https://www.aasthapediatrics.com",
+    "lat": 28.7058,
+    "lng": 77.1264
+  },
+  {
+    "id": "in-mumbai-1",
+    "name": "Ummeed Child Development Center",
+    "type": "Developmental Center",
+    "address": "Ground Floor, Subodh House, 20-A, Pedder Road, Mumbai, Maharashtra 400026",
+    "phone": "+91 22 6248 8100",
+    "website": "https://www.ummeed.org",
+    "lat": 18.9715,
+    "lng": 72.8099
+  },
+  {
+    "id": "in-mumbai-2",
+    "name": "Kokilaben Dhirubhai Ambani Hospital ASD Centre",
+    "type": "Hospital Department",
+    "address": "Rao Saheb Achutrao Patwardhan Marg, Four Bungalows, Andheri West, Mumbai 400053",
+    "phone": "+91 22 3099 9999",
+    "website": "https://www.kokilabenhospital.com",
+    "lat": 19.1311,
+    "lng": 72.8252
+  },
+  {
+    "id": "in-mumbai-3",
+    "name": "Pinnacle Child Development Clinic",
+    "type": "Developmental Clinic",
+    "address": "Bandra West, Mumbai, Maharashtra 400050",
+    "phone": "+91 22 2640 4455",
+    "website": "https://www.pinnaclechild.com",
+    "lat": 19.0544,
+    "lng": 72.8402
+  },
+  {
+    "id": "in-mumbai-4",
+    "name": "Tathastu Occupational Therapy & Autism Clinic",
+    "type": "Therapy Clinic",
+    "address": "Dadar West, Mumbai, Maharashtra 400028",
+    "phone": "+91 98200 12345",
+    "website": "https://www.tathastuot.com",
+    "lat": 19.0178,
+    "lng": 72.8422
+  },
+  {
+    "id": "in-mumbai-5",
+    "name": "KEM Hospital Child Guidance Clinic",
+    "type": "Government Hospital Dept",
+    "address": "Acharya Donde Marg, Parel, Mumbai, Maharashtra 400012",
+    "phone": "+91 22 2410 7000",
+    "website": "https://www.kem.edu",
+    "lat": 19.0028,
+    "lng": 72.8424
+  },
+  {
+    "id": "in-mumbai-6",
+    "name": "Sion Hospital Autism Intervention Centre",
+    "type": "Government Center",
+    "address": "Sion East, Mumbai, Maharashtra 400022",
+    "phone": "+91 22 2407 6381",
+    "website": "https://www.ltmgh.com",
+    "lat": 19.0366,
+    "lng": 72.8601
+  },
+  {
+    "id": "in-mumbai-7",
+    "name": "New Horizons Child Development Centre",
+    "type": "Developmental Clinic",
+    "address": "Goregaon East, Mumbai, Maharashtra 400063",
+    "phone": "+91 22 2872 7700",
+    "website": "https://www.newhorizonsindia.org",
+    "lat": 19.1672,
+    "lng": 72.8552
+  },
+  {
+    "id": "in-mumbai-8",
+    "name": "Tata Memorial Pediatric Psychiatry Division",
+    "type": "Specialty Center",
+    "address": "Parel, Mumbai, Maharashtra 400012",
+    "phone": "+91 22 2417 7000",
+    "website": "https://tmc.gov.in",
+    "lat": 19.0042,
+    "lng": 72.8431
+  },
+  {
+    "id": "in-mumbai-9",
+    "name": "Therapy India Autism Centre",
+    "type": "Therapy Clinic",
+    "address": "Thane West, Thane, Maharashtra 400602",
+    "phone": "+91 22 2544 5566",
+    "website": "https://www.therapyindia.org",
+    "lat": 19.2001,
+    "lng": 72.9722
+  },
+  {
+    "id": "in-mumbai-10",
+    "name": "Nirali Pediatric Rehabilitation Centre",
+    "type": "Rehab Clinic",
+    "address": "Vile Parle West, Mumbai, Maharashtra 400056",
+    "phone": "+91 22 2618 1818",
+    "website": "https://www.niralirehab.com",
+    "lat": 19.1022,
+    "lng": 72.8399
+  },
+  {
+    "id": "in-mumbai-11",
+    "name": "H. N. Reliance Foundation Child Clinic",
+    "type": "Medical Center",
+    "address": "Girgaon, Mumbai, Maharashtra 400004",
+    "phone": "+91 22 6130 3030",
+    "website": "https://www.rfhospital.org",
+    "lat": 18.9582,
+    "lng": 72.8202
+  },
+  {
+    "id": "in-mumbai-12",
+    "name": "Samavesh Autism & Sensory Clinic",
+    "type": "Autism Center",
+    "address": "Chembur East, Mumbai, Maharashtra 400071",
+    "phone": "+91 99200 44556",
+    "website": "https://www.samaveshautism.in",
+    "lat": 19.0622,
+    "lng": 72.8992
+  },
+  {
+    "id": "in-mumbai-13",
+    "name": "Insight Psychological Services",
+    "type": "Psychological Center",
+    "address": "Mulund West, Mumbai, Maharashtra 400080",
+    "phone": "+91 22 2568 8989",
+    "website": "https://www.insightpsych.in",
+    "lat": 19.1724,
+    "lng": 72.9555
+  },
+  {
+    "id": "in-mumbai-14",
+    "name": "Ananya Child Therapy Clinic",
+    "type": "Therapy Clinic",
+    "address": "Khar West, Mumbai, Maharashtra 400052",
+    "phone": "+91 22 2605 5566",
+    "website": "https://www.ananyatherapy.com",
+    "lat": 19.0699,
+    "lng": 72.8366
+  },
+  {
+    "id": "in-mumbai-15",
+    "name": "Fortis Child Care & Developmental Unit",
+    "type": "Hospital Unit",
+    "address": "Mulund Link Road, Mulund West, Mumbai 400078",
+    "phone": "+91 22 4365 4365",
+    "website": "https://www.fortishealthcare.com",
+    "lat": 19.1624,
+    "lng": 72.9355
+  },
+  {
+    "id": "in-bangalore-1",
+    "name": "NIMHANS Child & Adolescent Psychiatry Department",
+    "type": "National Institute",
+    "address": "Hosur Road, Lakkasandra, Wilson Garden, Bengaluru, Karnataka 560029",
+    "phone": "+91 80 2699 5000",
+    "website": "https://www.nimhans.ac.in",
+    "lat": 12.9431,
+    "lng": 77.5971
+  },
+  {
+    "id": "in-bangalore-2",
+    "name": "The Spastics Society of Karnataka",
+    "type": "Diagnostic & Support",
+    "address": "31st Cross, 5th Main Rd, Sector 6, HSR Layout, Bengaluru, Karnataka 560102",
+    "phone": "+91 80 2572 2623",
+    "website": "https://www.spasticsocietykarnataka.org",
+    "lat": 12.9152,
+    "lng": 77.6258
+  },
+  {
+    "id": "in-bangalore-3",
+    "name": "CADABAMS Child Development Centre",
+    "type": "Mental Health Center",
+    "address": "J. P. Nagar 2nd Phase, Bengaluru, Karnataka 560078",
+    "phone": "+91 80 2664 6464",
+    "website": "https://www.cadabams.org",
+    "lat": 12.9112,
+    "lng": 77.5878
+  },
+  {
+    "id": "in-bangalore-4",
+    "name": "Aadhya Child Development Clinic",
+    "type": "Pediatric Clinic",
+    "address": "Koramangala 4th Block, Bengaluru, Karnataka 560034",
+    "phone": "+91 99000 88776",
+    "website": "https://www.aadhyachild.com",
+    "lat": 12.9332,
+    "lng": 77.6245
+  },
+  {
+    "id": "in-bangalore-5",
+    "name": "St. John's Medical College Child Guidance Clinic",
+    "type": "Medical College Dept",
+    "address": "Sarjapur Road, John Nagar, Koramangala, Bengaluru 560034",
+    "phone": "+91 80 2206 5000",
+    "website": "https://www.stjohns.in",
+    "lat": 12.9338,
+    "lng": 77.6268
+  },
+  {
+    "id": "in-bangalore-6",
+    "name": "Prayas Child Development Centre",
+    "type": "Developmental Center",
+    "address": "Indiranagar, Bengaluru, Karnataka 560038",
+    "phone": "+91 80 4123 4567",
+    "website": "https://www.prayaschild.org",
+    "lat": 12.9784,
+    "lng": 77.6408
+  },
+  {
+    "id": "in-bangalore-7",
+    "name": "Stepping Stones Autism Intervention Centre",
+    "type": "Autism Center",
+    "address": "HSR Layout Sector 2, Bengaluru, Karnataka 560102",
+    "phone": "+91 98450 12345",
+    "website": "https://www.steppingstonesindia.com",
+    "lat": 12.9102,
+    "lng": 77.6422
+  },
+  {
+    "id": "in-bangalore-8",
+    "name": "Aster CMI Hospital Child Rehab Center",
+    "type": "Hospital Center",
+    "address": "Hebbal, Bengaluru, Karnataka 560092",
+    "phone": "+91 80 4345 4345",
+    "website": "https://www.asterbangalore.com",
+    "lat": 13.0498,
+    "lng": 77.5892
+  },
+  {
+    "id": "in-bangalore-9",
+    "name": "Asha Integrated Therapy Center",
+    "type": "Therapy Clinic",
+    "address": "Jayanagar 4th Block, Bengaluru, Karnataka 560011",
+    "phone": "+91 80 2244 8899",
+    "website": "https://www.ashatherapy.com",
+    "lat": 12.9288,
+    "lng": 77.5824
+  },
+  {
+    "id": "in-bangalore-10",
+    "name": "Lakeside Medical Centre - Child Unit",
+    "type": "Hospital Unit",
+    "address": "Ulsoor Road, Bengaluru, Karnataka 560042",
+    "phone": "+91 80 2531 3333",
+    "website": "https://www.lakesidehospital.com",
+    "lat": 12.9754,
+    "lng": 77.6189
+  },
+  {
+    "id": "in-bangalore-11",
+    "name": "Rainbow Children's Hospital Development Dept",
+    "type": "Pediatric Hospital",
+    "address": "Marathahalli, Bengaluru, Karnataka 560037",
+    "phone": "+91 80 4242 4242",
+    "website": "https://www.rainbowhospitals.in",
+    "lat": 12.9554,
+    "lng": 77.7011
+  },
+  {
+    "id": "in-bangalore-12",
+    "name": "Manipal Hospital Child Development Centre",
+    "type": "Hospital Department",
+    "address": "HAL Old Airport Road, Bengaluru, Karnataka 560017",
+    "phone": "+91 80 2502 4444",
+    "website": "https://www.manipalhospitals.com",
+    "lat": 12.9612,
+    "lng": 77.6482
+  },
+  {
+    "id": "in-bangalore-13",
+    "name": "Parijma Pediatric Rehabilitation Centre",
+    "type": "Rehab Center",
+    "address": "Wilson Garden, Bengaluru, Karnataka 560027",
+    "phone": "+91 80 2223 8818",
+    "website": "https://www.parijma.com",
+    "lat": 12.9465,
+    "lng": 77.5934
+  },
+  {
+    "id": "in-bangalore-14",
+    "name": "Chetana Child Development Unit",
+    "type": "Therapy Clinic",
+    "address": "Malleshwaram, Bengaluru, Karnataka 560003",
+    "phone": "+91 80 2334 5566",
+    "website": "https://www.chetanachild.org",
+    "lat": 12.9984,
+    "lng": 77.5721
+  },
+  {
+    "id": "in-bangalore-15",
+    "name": "Sristi Child Psychiatric and Autism Clinic",
+    "type": "Psychiatry Clinic",
+    "address": "Whitefield, Bengaluru, Karnataka 560066",
+    "phone": "+91 99011 22334",
+    "website": "https://www.sristiclinic.com",
+    "lat": 12.9698,
+    "lng": 77.7499
+  },
+  {
+    "id": "in-chennai-1",
+    "name": "Sankalp Centre for Autism and Special Needs",
+    "type": "Autism Center",
+    "address": "Plot No 46, Second Main Road, Anna Nagar West, Chennai, Tamil Nadu 600040",
+    "phone": "+91 44 2615 4488",
+    "website": "https://www.sankalpasd.org",
+    "lat": 13.085,
+    "lng": 80.2012
+  },
+  {
+    "id": "in-chennai-2",
+    "name": "NIEPMD Autism Assessment Unit",
+    "type": "National Institute",
+    "address": "East Coast Road, Muttukadu, Kovalam, Chennai, Tamil Nadu 603112",
+    "phone": "+91 44 2747 2113",
+    "website": "https://www.niepmd.tn.nic.in",
+    "lat": 12.7912,
+    "lng": 80.2452
+  },
+  {
+    "id": "in-chennai-3",
+    "name": "V-Excel Educational Trust - Autism Unit",
+    "type": "Developmental Center",
+    "address": "Mylapore, Chennai, Tamil Nadu 600004",
+    "phone": "+91 44 2495 6373",
+    "website": "https://www.v-excel.org",
+    "lat": 13.0252,
+    "lng": 80.2682
+  },
+  {
+    "id": "in-chennai-4",
+    "name": "Nethra Child Development Clinic",
+    "type": "Pediatric Clinic",
+    "address": "Adyar, Chennai, Tamil Nadu 600020",
+    "phone": "+91 44 2442 1234",
+    "website": "https://www.nethrachild.com",
+    "lat": 13.0064,
+    "lng": 80.2577
+  },
+  {
+    "id": "in-chennai-5",
+    "name": "Institute of Child Health (ICH)",
+    "type": "Government Hospital",
+    "address": "Halls Road, Egmore, Chennai, Tamil Nadu 600008",
+    "phone": "+91 44 2819 1133",
+    "website": "https://www.ich.org.in",
+    "lat": 13.0792,
+    "lng": 80.2592
+  },
+  {
+    "id": "in-chennai-6",
+    "name": "Madras Medical College Child Guidance Clinic",
+    "type": "Government Dept",
+    "address": "Egmore, Chennai, Tamil Nadu 600008",
+    "phone": "+91 44 2530 5000",
+    "website": "https://www.mmc.tn.gov.in",
+    "lat": 13.0811,
+    "lng": 80.2745
+  },
+  {
+    "id": "in-chennai-7",
+    "name": "Milestones Child Development Centre",
+    "type": "Developmental Center",
+    "address": "T. Nagar, Chennai, Tamil Nadu 600017",
+    "phone": "+91 44 4212 9900",
+    "website": "https://www.milestoneschild.in",
+    "lat": 13.0418,
+    "lng": 80.2312
+  },
+  {
+    "id": "in-chennai-8",
+    "name": "MGM Healthcare Pediatric Rehab Center",
+    "type": "Hospital Center",
+    "address": "Aminjikarai, Chennai, Tamil Nadu 600029",
+    "phone": "+91 44 4520 1234",
+    "website": "https://www.mgmhealthcare.in",
+    "lat": 13.0744,
+    "lng": 80.2199
+  },
+  {
+    "id": "in-chennai-9",
+    "name": "Amrit Centre for Special Needs",
+    "type": "Support Center",
+    "address": "Velachery, Chennai, Tamil Nadu 600042",
+    "phone": "+91 44 2243 5566",
+    "website": "https://www.amritcentre.org",
+    "lat": 12.9812,
+    "lng": 80.2244
+  },
+  {
+    "id": "in-chennai-10",
+    "name": "Kanchi Kamakoti Childs Trust Hospital",
+    "type": "Hospital Unit",
+    "address": "Nungambakkam, Chennai, Tamil Nadu 600034",
+    "phone": "+91 44 4200 1800",
+    "website": "https://www.kkcth.org",
+    "lat": 13.0612,
+    "lng": 80.2389
+  },
+  {
+    "id": "in-chennai-11",
+    "name": "Apollo Children's Hospital Development Center",
+    "type": "Pediatric Hospital",
+    "address": "Thousand Lights, Chennai, Tamil Nadu 600006",
+    "phone": "+91 44 2829 0200",
+    "website": "https://www.apollohospitals.com",
+    "lat": 13.0604,
+    "lng": 80.2522
+  },
+  {
+    "id": "in-chennai-12",
+    "name": "Therapy World Speech & Autism Center",
+    "type": "Therapy Clinic",
+    "address": "Valasaravakkam, Chennai, Tamil Nadu 600087",
+    "phone": "+91 98400 99887",
+    "website": "https://www.therapyworld.in",
+    "lat": 13.0412,
+    "lng": 80.1742
+  },
+  {
+    "id": "in-chennai-13",
+    "name": "Fortis Malar Hospital Child Unit",
+    "type": "Hospital Unit",
+    "address": "Adyar, Chennai, Tamil Nadu 600020",
+    "phone": "+91 44 4242 4242",
+    "website": "https://www.fortismalar.com",
+    "lat": 13.0035,
+    "lng": 80.2582
+  },
+  {
+    "id": "in-chennai-14",
+    "name": "Step by Step Child Development Center",
+    "type": "Developmental Clinic",
+    "address": "Mogappair East, Chennai, Tamil Nadu 600037",
+    "phone": "+91 44 2656 1234",
+    "website": "https://www.stepbystepchild.org",
+    "lat": 13.0884,
+    "lng": 80.1821
+  },
+  {
+    "id": "in-chennai-15",
+    "name": "Sri Ramachandra Hospital Child Psychiatry",
+    "type": "Medical Center Dept",
+    "address": "Porur, Chennai, Tamil Nadu 600116",
+    "phone": "+91 44 2476 8021",
+    "website": "https://www.sriramachandra.edu.in",
+    "lat": 13.0368,
+    "lng": 80.1412
+  },
+  {
+    "id": "in-hyderabad-1",
+    "name": "Sweekaar Academy of Rehabilitation Sciences",
+    "type": "Rehabilitation Center",
+    "address": "Upkaar Complex, Secunderabad, Hyderabad, Telangana 500003",
+    "phone": "+91 40 2784 3338",
+    "website": "https://www.sweekaar.org",
+    "lat": 17.4435,
+    "lng": 78.4989
+  },
+  {
+    "id": "in-hyderabad-2",
+    "name": "NIMS (Nizam's Institute of Medical Sciences) Pediatric Department",
+    "type": "Medical Institute",
+    "address": "Panjagutta, Hyderabad, Telangana 500082",
+    "phone": "+91 40 2348 9000",
+    "website": "https://www.nims.edu.in",
+    "lat": 17.4252,
+    "lng": 78.4552
+  },
+  {
+    "id": "in-hyderabad-3",
+    "name": "Joy Child Development Centre",
+    "type": "Developmental Center",
+    "address": "Banjara Hills Road No. 12, Hyderabad, Telangana 500034",
+    "phone": "+91 40 2330 1234",
+    "website": "https://www.joycdc.com",
+    "lat": 17.4112,
+    "lng": 78.4382
+  },
+  {
+    "id": "in-hyderabad-4",
+    "name": "Prerana Special School and Autism Centre",
+    "type": "Autism Center",
+    "address": "Jubilee Hills Road No. 36, Hyderabad, Telangana 500033",
+    "phone": "+91 99499 55566",
+    "website": "https://www.preranaspecialschool.org",
+    "lat": 17.4332,
+    "lng": 78.4045
+  },
+  {
+    "id": "in-hyderabad-5",
+    "name": "Niloufer Hospital Child Guidance Clinic",
+    "type": "Government Pediatric Hosp",
+    "address": "Red Hills, Lakdikapul, Hyderabad, Telangana 500004",
+    "phone": "+91 40 2339 4050",
+    "website": "https://www.nilouferhospital.org",
+    "lat": 17.4038,
+    "lng": 78.4592
+  },
+  {
+    "id": "in-hyderabad-6",
+    "name": "Continental Hospitals Child Rehab Division",
+    "type": "Hospital Department",
+    "address": "Gachibowli, Hyderabad, Telangana 500032",
+    "phone": "+91 40 6700 0000",
+    "website": "https://www.continentalhospitals.com",
+    "lat": 17.4284,
+    "lng": 78.3408
+  },
+  {
+    "id": "in-hyderabad-7",
+    "name": "Milestones Child Development Clinic (Hyderabad)",
+    "type": "Developmental Clinic",
+    "address": "Madhapur, Hyderabad, Telangana 500081",
+    "phone": "+91 90000 12345",
+    "website": "https://www.milestoneshyderabad.com",
+    "lat": 17.4482,
+    "lng": 78.3899
+  },
+  {
+    "id": "in-hyderabad-8",
+    "name": "KIMS Hospital Pediatric Psychiatry",
+    "type": "Hospital Center",
+    "address": "Secunderabad, Hyderabad, Telangana 500003",
+    "phone": "+91 40 4488 5000",
+    "website": "https://www.kimshospitals.com",
+    "lat": 17.4354,
+    "lng": 78.4892
+  },
+  {
+    "id": "in-hyderabad-9",
+    "name": "Aakarsha Speech and Autism Centre",
+    "type": "Therapy Clinic",
+    "address": "Kukatpally, Hyderabad, Telangana 500072",
+    "phone": "+91 40 2306 5566",
+    "website": "https://www.aakarshacentre.com",
+    "lat": 17.4988,
+    "lng": 78.4024
+  },
+  {
+    "id": "in-hyderabad-10",
+    "name": "Saraswati Sensory Integration Center",
+    "type": "Therapy Clinic",
+    "address": "Dilsukhnagar, Hyderabad, Telangana 500036",
+    "phone": "+91 90001 88899",
+    "website": "https://www.saraswatisensory.com",
+    "lat": 17.3754,
+    "lng": 78.5289
+  },
+  {
+    "id": "in-hyderabad-11",
+    "name": "Rainbow Children's Hospital Developmental Clinic",
+    "type": "Pediatric Hospital",
+    "address": "Banjara Hills, Hyderabad, Telangana 500034",
+    "phone": "+91 40 4466 5000",
+    "website": "https://www.rainbowhospitals.in",
+    "lat": 17.4154,
+    "lng": 78.4489
+  },
+  {
+    "id": "in-hyderabad-12",
+    "name": "Apollo Hospitals Developmental Pediatrics",
+    "type": "Hospital Department",
+    "address": "Jubilee Hills, Hyderabad, Telangana 500033",
+    "phone": "+91 40 2360 7777",
+    "website": "https://hyderabad.apollohospitals.com",
+    "lat": 17.4212,
+    "lng": 78.4082
+  },
+  {
+    "id": "in-hyderabad-13",
+    "name": "Pinnacle Child Care & Learning Centre",
+    "type": "Special School Center",
+    "address": "Begumpet, Hyderabad, Telangana 500016",
+    "phone": "+91 40 2776 8818",
+    "website": "https://www.pinnaclechildcare.com",
+    "lat": 17.4465,
+    "lng": 78.4634
+  },
+  {
+    "id": "in-hyderabad-14",
+    "name": "Hope Early Intervention & Autism Unit",
+    "type": "Early Intervention",
+    "address": "Miyapur, Hyderabad, Telangana 500049",
+    "phone": "+91 40 2334 9999",
+    "website": "https://www.hopeearly.org",
+    "lat": 17.4984,
+    "lng": 78.3521
+  },
+  {
+    "id": "in-hyderabad-15",
+    "name": "Little Stars Pediatric Psychiatry & Rehab Center",
+    "type": "Mental Health Center",
+    "address": "Gachibowli, Hyderabad, Telangana 500032",
+    "phone": "+91 99011 55667",
+    "website": "https://www.littlestarspsych.com",
+    "lat": 17.4398,
+    "lng": 78.3699
+  },
+  {
+    "id": "in-pune-1",
+    "name": "KEM Hospital Child Development Centre (Pune)",
+    "type": "Medical Center Department",
+    "address": "Rasta Peth, Pune, Maharashtra 411011",
+    "phone": "+91 20 2621 7300",
+    "website": "https://www.kemhospitalpune.org",
+    "lat": 18.5218,
+    "lng": 73.8715
+  },
+  {
+    "id": "in-pune-2",
+    "name": "Prerna Child Development & Autism Clinic",
+    "type": "Developmental Clinic",
+    "address": "Shivajinagar, Pune, Maharashtra 411005",
+    "phone": "+91 20 2553 4455",
+    "website": "https://www.prernapune.com",
+    "lat": 18.5302,
+    "lng": 73.8529
+  },
+  {
+    "id": "in-pune-3",
+    "name": "Jehangir Hospital Pediatric Psychiatry",
+    "type": "Hospital Department",
+    "address": "Sassoon Road, Pune, Maharashtra 411001",
+    "phone": "+91 20 6681 9999",
+    "website": "https://www.jehangirhospital.com",
+    "lat": 18.5282,
+    "lng": 73.8762
+  },
+  {
+    "id": "in-pune-4",
+    "name": "Sahyadri Speciality Hospital Child Unit",
+    "type": "Hospital Unit",
+    "address": "Deccan Gymkhana, Pune, Maharashtra 411004",
+    "phone": "+91 20 6721 3000",
+    "website": "https://www.sahyadrihospital.com",
+    "lat": 18.5147,
+    "lng": 73.8408
+  },
+  {
+    "id": "in-pune-5",
+    "name": "Deenanath Mangeshkar Hospital Pediatric Rehab",
+    "type": "Hospital Center",
+    "address": "Erandwane, Pune, Maharashtra 411004",
+    "phone": "+91 20 4015 1000",
+    "website": "https://www.dmhospital.org",
+    "lat": 18.5088,
+    "lng": 73.8322
+  },
+  {
+    "id": "in-pune-6",
+    "name": "Aastha Child Rehabilitation Centre",
+    "type": "Rehabilitation Clinic",
+    "address": "Kothrud, Pune, Maharashtra 411038",
+    "phone": "+91 20 2545 5566",
+    "website": "https://www.aastharehab.org",
+    "lat": 18.5074,
+    "lng": 73.8078
+  },
+  {
+    "id": "in-pune-7",
+    "name": "Saraswati Speech and Autism Centre",
+    "type": "Therapy Clinic",
+    "address": "Hadapsar, Pune, Maharashtra 411028",
+    "phone": "+91 90002 99988",
+    "website": "https://www.saraswatispeech.com",
+    "lat": 18.5089,
+    "lng": 73.9258
+  },
+  {
+    "id": "in-pune-8",
+    "name": "Step by Step Child Development Unit (Pune)",
+    "type": "Developmental Clinic",
+    "address": "Aundh, Pune, Maharashtra 411007",
+    "phone": "+91 20 2588 1234",
+    "website": "https://www.stepbysteppune.com",
+    "lat": 18.5584,
+    "lng": 73.8077
+  },
+  {
+    "id": "in-pune-9",
+    "name": "Fortis Child Care Clinic (Pune)",
+    "type": "Pediatric Clinic",
+    "address": "Viman Nagar, Pune, Maharashtra 411014",
+    "phone": "+91 20 4004 4004",
+    "website": "https://www.fortispune.com",
+    "lat": 18.5674,
+    "lng": 73.9142
+  },
+  {
+    "id": "in-pune-10",
+    "name": "Mindbridge Neuropsychiatry & Autism Clinic",
+    "type": "Mental Health Center",
+    "address": "Kalyani Nagar, Pune, Maharashtra 411006",
+    "phone": "+91 99012 33445",
+    "website": "https://www.mindbridgepune.com",
+    "lat": 18.5498,
+    "lng": 73.9011
+  },
+  {
+    "id": "in-kolkata-1",
+    "name": "Kolkata Autism Society & Intervention Centre",
+    "type": "Autism Center",
+    "address": "Salt Lake Sector II, Kolkata, West Bengal 700091",
+    "phone": "+91 33 2358 1234",
+    "website": "https://www.kolkataautism.org",
+    "lat": 22.5855,
+    "lng": 88.4189
+  },
+  {
+    "id": "in-kolkata-2",
+    "name": "Institute of Child Health (Kolkata)",
+    "type": "Government Pediatric Hosp",
+    "address": "Dilkhusa Street, Park Circus, Kolkata, West Bengal 700017",
+    "phone": "+91 33 2287 5566",
+    "website": "https://www.ichkolkata.org",
+    "lat": 22.5412,
+    "lng": 88.3732
+  },
+  {
+    "id": "in-kolkata-3",
+    "name": "AMRI Hospitals Child Guidance Clinic",
+    "type": "Hospital Department",
+    "address": "Dhakuria, Kolkata, West Bengal 700029",
+    "phone": "+91 33 6680 0000",
+    "website": "https://www.amrihospitals.in",
+    "lat": 22.5082,
+    "lng": 88.3682
+  },
+  {
+    "id": "in-kolkata-4",
+    "name": "Peerless Hospital Child Rehab Division",
+    "type": "Hospital Division",
+    "address": "Panchasayee, Garia, Kolkata, West Bengal 700094",
+    "phone": "+91 33 4011 1222",
+    "website": "https://www.peerlesshospital.com",
+    "lat": 22.4812,
+    "lng": 88.3999
+  },
+  {
+    "id": "in-kolkata-5",
+    "name": "Apollo Gleneagles Child Development Unit",
+    "type": "Hospital Department",
+    "address": "Canal Circular Road, Kadapara, Kolkata, West Bengal 700054",
+    "phone": "+91 33 2320 3040",
+    "website": "https://kolkata.apollohospitals.com",
+    "lat": 22.5788,
+    "lng": 88.3989
+  },
+  {
+    "id": "in-kolkata-6",
+    "name": "Pradip Centre for Autism & Special Education",
+    "type": "Support Center",
+    "address": "Behala, Kolkata, West Bengal 700034",
+    "phone": "+91 33 2445 4433",
+    "website": "https://www.pradipcentre.org",
+    "lat": 22.4965,
+    "lng": 88.3134
+  },
+  {
+    "id": "in-kolkata-7",
+    "name": "Milestones Child Development Clinic (Kolkata)",
+    "type": "Developmental Clinic",
+    "address": "Gariahat, Kolkata, West Bengal 700019",
+    "phone": "+91 90003 44556",
+    "website": "https://www.milestoneskolkata.com",
+    "lat": 22.5222,
+    "lng": 88.3699
+  },
+  {
+    "id": "in-kolkata-8",
+    "name": "Fortis Hospital Pediatric Rehab",
+    "type": "Hospital Center",
+    "address": "Anandapur, Kolkata, West Bengal 700107",
+    "phone": "+91 33 6628 4444",
+    "website": "https://www.fortiskolkata.com",
+    "lat": 22.5154,
+    "lng": 88.4022
+  },
+  {
+    "id": "in-kolkata-9",
+    "name": "Manovikas Kendra Rehabilitation Centre",
+    "type": "National Rehab Center",
+    "address": "E.M. Bypass, Kolkata, West Bengal 700107",
+    "phone": "+91 33 2442 8275",
+    "website": "https://www.manovikaskendra.org",
+    "lat": 12.9698,
+    "lng": 77.7499
+  },
+  {
+    "id": "in-kolkata-10",
+    "name": "Kothari Medical Centre - Pediatric Psychiatry",
+    "type": "Hospital Unit",
+    "address": "Alipore, Kolkata, West Bengal 700027",
+    "phone": "+91 33 2456 7050",
+    "website": "https://www.kotharimedical.com",
+    "lat": 22.5312,
+    "lng": 88.3302
+  },
+  {
+    "id": "in-kochi-1",
+    "name": "CADRRE Center for Autism & Developmental Research",
+    "type": "Autism Center",
+    "address": "Kaloor, Ernakulam, Kochi, Kerala 682017",
+    "phone": "+91 484 240 1234",
+    "website": "https://www.cadrre.org",
+    "lat": 9.9912,
+    "lng": 76.2942
+  },
+  {
+    "id": "in-kochi-2",
+    "name": "Aster Medcity Child Development Centre",
+    "type": "Hospital Department",
+    "address": "Cheranelloor, Kochi, Kerala 682027",
+    "phone": "+91 484 669 9999",
+    "website": "https://www.astermedcity.com",
+    "lat": 10.0522,
+    "lng": 76.2652
+  },
+  {
+    "id": "in-kochi-3",
+    "name": "Amrita Institute of Medical Sciences Child Psychiatry",
+    "type": "Medical Institute Dept",
+    "address": "Ponekkara, Kochi, Kerala 682041",
+    "phone": "+91 484 285 1234",
+    "website": "https://www.amritahospitals.org",
+    "lat": 10.0212,
+    "lng": 76.2882
+  },
+  {
+    "id": "in-kochi-4",
+    "name": "Renai Medicity Pediatric Rehab Clinic",
+    "type": "Hospital Unit",
+    "address": "Palarivattom, Kochi, Kerala 682025",
+    "phone": "+91 484 300 9000",
+    "website": "https://www.renaimedicity.org",
+    "lat": 9.9984,
+    "lng": 76.3045
+  },
+  {
+    "id": "in-kochi-5",
+    "name": "Medical Trust Hospital Child Psychiatry Unit",
+    "type": "Hospital Unit",
+    "address": "M.G. Road, Kochi, Kerala 682016",
+    "phone": "+91 484 235 8031",
+    "website": "https://www.medicaltrusthospital.com",
+    "lat": 9.9638,
+    "lng": 76.2852
+  },
+  {
+    "id": "in-kochi-6",
+    "name": "Autism Club Kerala & Therapy Centre",
+    "type": "Support Center",
+    "address": "Edappally, Kochi, Kerala 682024",
+    "phone": "+91 99012 99887",
+    "website": "https://www.autismclubkerala.org",
+    "lat": 10.0254,
+    "lng": 76.3122
+  },
+  {
+    "id": "in-kochi-7",
+    "name": "Lisie Hospital Child Rehab Center",
+    "type": "Hospital Center",
+    "address": "Kaloor, Kochi, Kerala 682017",
+    "phone": "+91 484 240 1001",
+    "website": "https://www.lisiehospital.org",
+    "lat": 9.9915,
+    "lng": 76.2889
+  },
+  {
+    "id": "in-kochi-8",
+    "name": "Prateeksha Child Development Clinic",
+    "type": "Developmental Clinic",
+    "address": "Vyttila, Kochi, Kerala 682019",
+    "phone": "+91 90004 55667",
+    "website": "https://www.prateekshaclinic.com",
+    "lat": 9.9699,
+    "lng": 76.3199
+  },
+  {
+    "id": "in-kochi-9",
+    "name": "Sunrise Hospital Child Rehabilitation Division",
+    "type": "Hospital Division",
+    "address": "Kakkanad, Kochi, Kerala 682030",
+    "phone": "+91 484 242 8913",
+    "website": "https://www.sunrisehospital.in",
+    "lat": 10.0154,
+    "lng": 76.3422
+  },
+  {
+    "id": "in-kochi-10",
+    "name": "KIMS Hospital Child Care & Development Centre",
+    "type": "Medical Center",
+    "address": "Pathadipalam, Kochi, Kerala 682033",
+    "phone": "+91 484 290 3000",
+    "website": "https://www.kimskochi.org",
+    "lat": 10.0384,
+    "lng": 76.3121
+  },
+  {
+    "id": "in-kollam-1",
+    "name": "Pranaah Child Development Centre",
+    "type": "Child Development Center",
+    "address": "Thevally, Kollam, Kerala 691009",
+    "phone": "+91 94002 99750",
+    "website": "https://www.pranaah.org",
+    "lat": 8.8958,
+    "lng": 76.5778
+  },
+  {
+    "id": "in-kollam-2",
+    "name": "Travancore Medicity Child Development Centre",
+    "type": "Hospital Department",
+    "address": "Mylapure, Umayanalloor, Kollam, Kerala 691589",
+    "phone": "+91 474 272 9393",
+    "website": "https://www.travancoremedicity.com",
+    "lat": 8.8758,
+    "lng": 76.6435
+  },
+  {
+    "id": "in-kollam-3",
+    "name": "Upasana Hospital Child Development Centre",
+    "type": "Hospital Unit",
+    "address": "Q.S. Road, Kadappakada, Kollam, Kerala 691001",
+    "phone": "+91 474 275 4235",
+    "website": "https://www.upasanahospital.com",
+    "lat": 8.887,
+    "lng": 76.591
+  },
+  {
+    "id": "in-kollam-4",
+    "name": "RIITS Child Development Centre",
+    "type": "Developmental Clinic",
+    "address": "Polayathodu, Kollam, Kerala 691010",
+    "phone": "+91 90480 12345",
+    "website": "https://www.riitscdc.in",
+    "lat": 8.8783,
+    "lng": 76.6092
+  },
+  {
+    "id": "in-kollam-5",
+    "name": "Moksha Child Development Center",
+    "type": "Therapy Clinic",
+    "address": "Vederpacha Arcade, Market Junction, Anchal, Kollam, Kerala 691306",
+    "phone": "+91 94477 99750",
+    "website": "https://www.mokshacdc.com",
+    "lat": 8.929,
+    "lng": 76.906
+  },
+  {
+    "id": "in-trivandrum-1",
+    "name": "National Institute of Speech and Hearing (NISH)",
+    "type": "National Institute",
+    "address": "NISH Road, Aakkulam, Sreekariyam P.O., Thiruvananthapuram, Kerala 695017",
+    "phone": "+91 471 294 4666",
+    "website": "https://www.nish.ac.in",
+    "lat": 8.5385,
+    "lng": 76.9035
+  },
+  {
+    "id": "in-trivandrum-2",
+    "name": "SAT Hospital Child Development Centre",
+    "type": "Medical College Department",
+    "address": "Medical College Campus, Thiruvananthapuram, Kerala 695011",
+    "phone": "+91 471 252 8251",
+    "website": "https://www.sathospital.org",
+    "lat": 8.5222,
+    "lng": 76.92
+  },
+  {
+    "id": "in-thrissur-1",
+    "name": "Daya General Hospital Neurodevelopmental Pediatric Centre",
+    "type": "Hospital Pediatric Dept",
+    "address": "Shornur Road, Thrissur, Kerala 680022",
+    "phone": "+91 487 247 5100",
+    "website": "https://www.dayageneralhospital.com",
+    "lat": 10.5401,
+    "lng": 76.2195
+  },
+  {
+    "id": "in-thrissur-2",
+    "name": "Autism Care Centre (Autism Society Thrissur)",
+    "type": "Support Care Centre",
+    "address": "Valarkavu, Thrissur, Kerala 680006",
+    "phone": "+91 94464 68000",
+    "website": "https://www.autismsocietythrissur.com",
+    "lat": 10.518,
+    "lng": 76.2412
+  },
+  {
+    "id": "in-thrissur-3",
+    "name": "Amala Institute of Medical Sciences Child Development Center",
+    "type": "Hospital Center",
+    "address": "Amala Nagar, Thrissur, Kerala 680555",
+    "phone": "+91 487 230 4000",
+    "website": "https://www.amalaims.org",
+    "lat": 10.5542,
+    "lng": 76.177
+  },
+  {
+    "id": "in-calicut-1",
+    "name": "IMHANS Child Development Clinic",
+    "type": "Hospital Department",
+    "address": "Govt. Medical College Campus, Kozhikode, Kerala 673008",
+    "phone": "+91 495 235 9358",
+    "website": "https://www.imhans.org",
+    "lat": 11.2725,
+    "lng": 75.8364
+  },
+  {
+    "id": "in-kottayam-1",
+    "name": "Government Medical College Kottayam Child Development Clinic",
+    "type": "Hospital Unit",
+    "address": "Gandhinagar, Kottayam, Kerala 686008",
+    "phone": "+91 481 259 7284",
+    "website": "https://www.kottayammedicalcollege.org",
+    "lat": 9.6285,
+    "lng": 76.5312
+  },
+  {
+    "id": "in-ahmedabad-1",
+    "name": "KD Hospital Child Development Centre",
+    "type": "Hospital Department",
+    "address": "Vaishnodevi Circle, SG Highway, Ahmedabad, Gujarat 382421",
+    "phone": "+91 79 6677 0000",
+    "website": "https://kdhospital.co.in",
+    "lat": 23.1145,
+    "lng": 72.5452
+  },
+  {
+    "id": "in-ahmedabad-2",
+    "name": "Pinnacle Autism Therapy Center",
+    "type": "Therapy Clinic",
+    "address": "Prahlad Nagar, Ahmedabad, Gujarat 380015",
+    "phone": "+91 99099 12345",
+    "website": "https://www.pinnacletherapy.in",
+    "lat": 23.0125,
+    "lng": 72.5088
+  },
+  {
+    "id": "in-jaipur-1",
+    "name": "Umang Jaipur (Center for Special Needs)",
+    "type": "Special Needs Center",
+    "address": "Shipra Path, Mansarovar, Jaipur, Rajasthan 302020",
+    "phone": "+91 141 278 1234",
+    "website": "https://www.umangjaipur.org",
+    "lat": 26.8525,
+    "lng": 75.7688
+  },
+  {
+    "id": "in-jaipur-2",
+    "name": "J K Lon Hospital Child Development Centre",
+    "type": "Government Hospital Dept",
+    "address": "JLN Marg, Jaipur, Rajasthan 302004",
+    "phone": "+91 141 256 0291",
+    "website": "https://www.jklonhospital.org",
+    "lat": 26.8922,
+    "lng": 75.8152
+  },
+  {
+    "id": "in-lucknow-1",
+    "name": "SGPGIMS Child Psychiatry & CDC",
+    "type": "Medical Institute Dept",
+    "address": "Raebareli Road, Lucknow, Uttar Pradesh 226014",
+    "phone": "+91 522 266 8700",
+    "website": "https://www.sgpgims.org.in",
+    "lat": 26.7425,
+    "lng": 80.9388
+  },
+  {
+    "id": "in-lucknow-2",
+    "name": "Prerna School & Therapy Centre",
+    "type": "Therapy Clinic",
+    "address": "Indira Nagar, Lucknow, Uttar Pradesh 226016",
+    "phone": "+91 94500 11223",
+    "website": "https://www.prernaschool.org",
+    "lat": 26.8822,
+    "lng": 80.9912
+  },
+  {
+    "id": "in-chandigarh-1",
+    "name": "PGIMER Child Psychiatry & Development Clinic",
+    "type": "Medical Institute Dept",
+    "address": "Sector 12, Chandigarh 160012",
+    "phone": "+91 172 274 7585",
+    "website": "https://pgimer.edu.in",
+    "lat": 30.7654,
+    "lng": 76.7725
+  },
+  {
+    "id": "in-chandigarh-2",
+    "name": "Griselda Child Development Centre",
+    "type": "Developmental Clinic",
+    "address": "Sector 35, Chandigarh 160035",
+    "phone": "+91 172 461 2345",
+    "website": "https://www.griseldacdc.com",
+    "lat": 30.7258,
+    "lng": 76.7589
+  },
+  {
+    "id": "in-indore-1",
+    "name": "Aisha Child Development Centre",
+    "type": "Developmental Clinic",
+    "address": "Vijay Nagar, Indore, Madhya Pradesh 452010",
+    "phone": "+91 731 400 9876",
+    "website": "https://www.aishacdc.com",
+    "lat": 22.7525,
+    "lng": 75.8912
+  },
+  {
+    "id": "in-bhopal-1",
+    "name": "Bhopal Memorial Hospital (BMHRC) Pediatric Unit",
+    "type": "Hospital Unit",
+    "address": "Karond, Bhopal, Madhya Pradesh 462038",
+    "phone": "+91 755 274 2212",
+    "website": "https://www.bmhrc.ac.in",
+    "lat": 23.3054,
+    "lng": 77.4122
+  },
+  {
+    "id": "in-bhubaneswar-1",
+    "name": "Open Arms Autism & Therapy Centre",
+    "type": "Autism Center",
+    "address": "Nayapalli, Bhubaneswar, Odisha 751012",
+    "phone": "+91 674 256 7890",
+    "website": "https://www.openarmsodisha.org",
+    "lat": 20.2912,
+    "lng": 85.8188
+  },
+  {
+    "id": "in-bhubaneswar-2",
+    "name": "AIIMS Bhubaneswar Pediatric & Child Psychiatry Unit",
+    "type": "Government Hospital Dept",
+    "address": "Sijua, Patrapada, Bhubaneswar, Odisha 751019",
+    "phone": "+91 674 247 6789",
+    "website": "https://aiimsbhubaneswar.nic.in",
+    "lat": 20.2458,
+    "lng": 85.7745
+  },
+  {
+    "id": "in-guwahati-1",
+    "name": "Shishu Sarothi (Centre for Rehabilitation & Development)",
+    "type": "Rehabilitation Center",
+    "address": "Birubari, Guwahati, Assam 781016",
+    "phone": "+91 361 247 0990",
+    "website": "https://www.shishusarothi.org",
+    "lat": 26.1554,
+    "lng": 91.7432
+  },
+  {
+    "id": "in-guwahati-2",
+    "name": "Guwahati Medical College Department of Child Psychiatry",
+    "type": "Hospital Department",
+    "address": "Bhangagarh, Guwahati, Assam 781032",
+    "phone": "+91 361 213 2525",
+    "website": "http://gmcassam.edu.in",
+    "lat": 26.1612,
+    "lng": 91.7689
+  },
+  {
+    "id": "in-patna-1",
+    "name": "AIIMS Patna Pediatric & CDC",
+    "type": "Government Hospital Dept",
+    "address": "Phulwarisharif, Patna, Bihar 801507",
+    "phone": "+91 612 245 1000",
+    "website": "https://aiimspatna.edu.in",
+    "lat": 25.5612,
+    "lng": 85.0489
+  },
+  {
+    "id": "in-patna-2",
+    "name": "Pahal Child Development & Neurorehabilitation Centre",
+    "type": "Rehab Center",
+    "address": "Kankarbagh, Patna, Bihar 800020",
+    "phone": "+91 99340 55667",
+    "website": "https://www.pahalrehab.com",
+    "lat": 25.5925,
+    "lng": 85.1589
+  },
+  {
+    "id": "in-ranchi-1",
+    "name": "Central Institute of Psychiatry (CIP) Child Guidance Clinic",
+    "type": "National Institute",
+    "address": "Kanke, Ranchi, Jharkhand 834006",
+    "phone": "+91 651 245 1115",
+    "website": "https://cipranchi.nic.in",
+    "lat": 23.4322,
+    "lng": 85.3212
+  },
+  {
+    "id": "in-ranchi-2",
+    "name": "Deepshikha Institute for Child Development",
+    "type": "Special Needs Center",
+    "address": "Ara Gate, Ranchi, Jharkhand 834010",
+    "phone": "+91 651 226 0122",
+    "website": "https://www.deepshikharanchi.org",
+    "lat": 23.3525,
+    "lng": 85.3989
+  },
+  {
+    "id": "in-vijayawada-1",
+    "name": "AIIMS Mangalagiri Pediatric Developmental Unit",
+    "type": "Government Hospital Dept",
+    "address": "Mangalagiri, Guntur District, Andhra Pradesh 522503",
+    "phone": "+91 8645 258200",
+    "website": "https://www.aiimsmangalagiri.edu.in",
+    "lat": 16.4384,
+    "lng": 80.5622
+  },
+  {
+    "id": "in-vizag-1",
+    "name": "Visakha Child Development Centre",
+    "type": "Developmental Clinic",
+    "address": "MVP Colony, Visakhapatnam, Andhra Pradesh 530017",
+    "phone": "+91 891 253 4455",
+    "website": "https://www.visakhacdc.org",
+    "lat": 17.7425,
+    "lng": 83.3312
+  },
+  {
+    "id": "in-coimbatore-1",
+    "name": "Coimbatore Child Development Centre",
+    "type": "Developmental Clinic",
+    "address": "R.S. Puram, Coimbatore, Tamil Nadu 641002",
+    "phone": "+91 422 254 3344",
+    "website": "https://www.coimbatorecdc.com",
+    "lat": 11.0125,
+    "lng": 76.9512
+  },
+  {
+    "id": "in-madurai-1",
+    "name": "Madurai Medical College Pediatric Development Unit",
+    "type": "Hospital Department",
+    "address": "Panagal Road, Madurai, Tamil Nadu 625020",
+    "phone": "+91 452 253 2525",
+    "website": "http://www.mdmc.tn.gov.in",
+    "lat": 9.9288,
+    "lng": 78.1322
+  },
+  {
+    "id": "in-mysore-1",
+    "name": "All India Institute of Speech and Hearing (AIISH) Child Guidance Clinic",
+    "type": "National Institute Clinic",
+    "address": "Naimisham Campus, Manasagangothri, Mysore, Karnataka 570006",
+    "phone": "+91 821 251 5410",
+    "website": "https://www.aiishmysore.in",
+    "lat": 12.3054,
+    "lng": 76.6212
+  }
+]

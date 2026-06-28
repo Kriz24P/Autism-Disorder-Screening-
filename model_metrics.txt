@@ -1,0 +1,229 @@
+================================================================================
+AUTISM ASD CLASSIFICATION ENSEMBLE EVALUATION REPORT
+================================================================================
+Generated at: 2026-06-23 17:59:01
+Training Data: 1022 samples (SMOTE balanced)
+Test Data: 160 samples
+
+
+--------------------------------------------------------------------------------
+Model: XGBoost (Tuned)
+--------------------------------------------------------------------------------
+Cross-Validation F1-score (5-fold): 90.15% (±3.38%)
+Test Accuracy:                  86.25%
+Test Precision:                 63.16%
+Test Recall:                    75.00%
+Test F1-score:                  68.57%
+Test ROC-AUC Score:             88.94%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.89      0.91       128
+           1       0.63      0.75      0.69        32
+
+    accuracy                           0.86       160
+   macro avg       0.78      0.82      0.80       160
+weighted avg       0.87      0.86      0.87       160
+
+Confusion Matrix:
+   Predicted Neg (0)   Predicted Pos (1)
+Actual Neg (0):  TN=114         FP=14
+Actual Pos (1):  FN=8           TP=24
+
+
+--------------------------------------------------------------------------------
+Model: Random Forest (Tuned)
+--------------------------------------------------------------------------------
+Cross-Validation F1-score (5-fold): 90.89% (±1.28%)
+Test Accuracy:                  83.75%
+Test Precision:                 57.50%
+Test Recall:                    71.88%
+Test F1-score:                  63.89%
+Test ROC-AUC Score:             90.28%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.87      0.90       128
+           1       0.57      0.72      0.64        32
+
+    accuracy                           0.84       160
+   macro avg       0.75      0.79      0.77       160
+weighted avg       0.86      0.84      0.84       160
+
+Confusion Matrix:
+   Predicted Neg (0)   Predicted Pos (1)
+Actual Neg (0):  TN=111         FP=17
+Actual Pos (1):  FN=9           TP=23
+
+
+--------------------------------------------------------------------------------
+Model: Gradient Boosting (Tuned)
+--------------------------------------------------------------------------------
+Cross-Validation F1-score (5-fold): 92.27% (±2.87%)
+Test Accuracy:                  85.62%
+Test Precision:                 63.64%
+Test Recall:                    65.62%
+Test F1-score:                  64.62%
+Test ROC-AUC Score:             89.21%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.91      0.91      0.91       128
+           1       0.64      0.66      0.65        32
+
+    accuracy                           0.86       160
+   macro avg       0.77      0.78      0.78       160
+weighted avg       0.86      0.86      0.86       160
+
+Confusion Matrix:
+   Predicted Neg (0)   Predicted Pos (1)
+Actual Neg (0):  TN=116         FP=12
+Actual Pos (1):  FN=11          TP=21
+
+
+--------------------------------------------------------------------------------
+Model: Extra Trees (Tuned)
+--------------------------------------------------------------------------------
+Cross-Validation F1-score (5-fold): 91.02% (±2.56%)
+Test Accuracy:                  83.75%
+Test Precision:                 58.82%
+Test Recall:                    62.50%
+Test F1-score:                  60.61%
+Test ROC-AUC Score:             88.88%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.90      0.89      0.90       128
+           1       0.59      0.62      0.61        32
+
+    accuracy                           0.84       160
+   macro avg       0.75      0.76      0.75       160
+weighted avg       0.84      0.84      0.84       160
+
+Confusion Matrix:
+   Predicted Neg (0)   Predicted Pos (1)
+Actual Neg (0):  TN=114         FP=14
+Actual Pos (1):  FN=12          TP=20
+
+
+--------------------------------------------------------------------------------
+Model: SVM (Tuned)
+--------------------------------------------------------------------------------
+Cross-Validation F1-score (5-fold): 90.91% (±1.93%)
+Test Accuracy:                  85.00%
+Test Precision:                 68.18%
+Test Recall:                    46.88%
+Test F1-score:                  55.56%
+Test ROC-AUC Score:             79.83%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.88      0.95      0.91       128
+           1       0.68      0.47      0.56        32
+
+    accuracy                           0.85       160
+   macro avg       0.78      0.71      0.73       160
+weighted avg       0.84      0.85      0.84       160
+
+Confusion Matrix:
+   Predicted Neg (0)   Predicted Pos (1)
+Actual Neg (0):  TN=121         FP=7
+Actual Pos (1):  FN=17          TP=15
+
+
+--------------------------------------------------------------------------------
+Model: Hard Voting Ensemble
+--------------------------------------------------------------------------------
+Cross-Validation F1-score (5-fold): 92.01% (±1.72%)
+Test Accuracy:                  86.88%
+Test Precision:                 65.71%
+Test Recall:                    71.88%
+Test F1-score:                  68.66%
+Test ROC-AUC Score:             81.25% (Binary Labels)
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.93      0.91      0.92       128
+           1       0.66      0.72      0.69        32
+
+    accuracy                           0.87       160
+   macro avg       0.79      0.81      0.80       160
+weighted avg       0.87      0.87      0.87       160
+
+Confusion Matrix:
+   Predicted Neg (0)   Predicted Pos (1)
+Actual Neg (0):  TN=116         FP=12
+Actual Pos (1):  FN=9           TP=23
+
+
+--------------------------------------------------------------------------------
+Model: Soft Voting Ensemble
+--------------------------------------------------------------------------------
+Cross-Validation F1-score (5-fold): 92.68% (±2.10%)
+Test Accuracy:                  86.25%
+Test Precision:                 64.71%
+Test Recall:                    68.75%
+Test F1-score:                  66.67%
+Test ROC-AUC Score:             90.65%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.92      0.91      0.91       128
+           1       0.65      0.69      0.67        32
+
+    accuracy                           0.86       160
+   macro avg       0.78      0.80      0.79       160
+weighted avg       0.87      0.86      0.86       160
+
+Confusion Matrix:
+   Predicted Neg (0)   Predicted Pos (1)
+Actual Neg (0):  TN=116         FP=12
+Actual Pos (1):  FN=10          TP=22
+
+
+--------------------------------------------------------------------------------
+Model: Stacking Ensemble
+--------------------------------------------------------------------------------
+Cross-Validation F1-score (5-fold): 92.57% (±2.74%)
+Test Accuracy:                  86.88%
+Test Precision:                 68.97%
+Test Recall:                    62.50%
+Test F1-score:                  65.57%
+Test ROC-AUC Score:             90.60%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.91      0.93      0.92       128
+           1       0.69      0.62      0.66        32
+
+    accuracy                           0.87       160
+   macro avg       0.80      0.78      0.79       160
+weighted avg       0.86      0.87      0.87       160
+
+Confusion Matrix:
+   Predicted Neg (0)   Predicted Pos (1)
+Actual Neg (0):  TN=119         FP=9
+Actual Pos (1):  FN=12          TP=20
+
+
+================================================================================
+PERFORMANCE COMPARISON SUMMARY TABLE
+================================================================================
+                    Model  CV F1 (5-Fold) Test Acc Test Prec Test Rec Test F1           Test ROC-AUC
+          XGBoost (Tuned) 90.15% (±3.38%)   86.25%    63.16%   75.00%  68.57%                 88.94%
+    Random Forest (Tuned) 90.89% (±1.28%)   83.75%    57.50%   71.88%  63.89%                 90.28%
+Gradient Boosting (Tuned) 92.27% (±2.87%)   85.62%    63.64%   65.62%  64.62%                 89.21%
+      Extra Trees (Tuned) 91.02% (±2.56%)   83.75%    58.82%   62.50%  60.61%                 88.88%
+              SVM (Tuned) 90.91% (±1.93%)   85.00%    68.18%   46.88%  55.56%                 79.83%
+     Hard Voting Ensemble 92.01% (±1.72%)   86.88%    65.71%   71.88%  68.66% 81.25% (Binary Labels)
+     Soft Voting Ensemble 92.68% (±2.10%)   86.25%    64.71%   68.75%  66.67%                 90.65%
+        Stacking Ensemble 92.57% (±2.74%)   86.88%    68.97%   62.50%  65.57%                 90.60%
+================================================================================
